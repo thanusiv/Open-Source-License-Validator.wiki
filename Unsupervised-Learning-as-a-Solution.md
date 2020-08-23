@@ -1,6 +1,6 @@
 Initially, the K-means clustering model was used to cluster the data. Ideally, the k value wanted would be 2 and specifically have the clusters of valid and invalid licenses. Since, this clustering algorithm is unaware of these details, it clusters purely off where the data lies in the vector space. The elbow method was used to determine the most optimal k. The k value and its respective inertia were graphed against each other up to a k value of 100. Figure 6 displays the elbow graph obtained. The elbow for this graph is about k=54 which can be made sense of since there are about 54 unique open-source licenses found in the dataset. The K-means clustering model cannot be used as a viable solution for the given problem since it cannot be used to cluster the dataset into 2 separate clusters optimally.
 
-![](https://drive.google.com/file/d/1cspTMQfVrkZlAsLbrxtbtuddIVMbqtBB/view?usp=sharing)
+
 
 Figure 6: Elbow graph obtained from K-means clustering algorithm
 
