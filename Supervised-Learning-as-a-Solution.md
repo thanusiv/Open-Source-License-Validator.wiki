@@ -6,38 +6,40 @@ Since the dataset that is being used is relatively small, 3-fold cross-validatio
 
 Table 1: Metrics obtained from the fastText supervised learning model on the test dataset
 
-	Precision	Recall	F1-Score	Support
-Invalid Comment Blocks (0)	98%	96%	97%	3770
-Valid Comment Blocks (1)	97%	98%	97%	4208
-Accuracy	-	-	97%	7978
-Macro Avg	97%	97%	97%	7978
-Weighted Avg	97%	97%	97%	7978
+|| Precision   |      Recall      |  F1-Score | Support |
+|-|----------|:-------------:|------:|--:|
+|Invalid Comment Blocks (0)| 98% |  96% | 97% |3770|
+|Valid Comment Blocks (1)| 97% | 98% |   97% |4208|
+|Accuracy| - | - |  97% |7978|
+|Macro Avg| 97% | 97% |   97% |7978|
+|Weighted Avg| 97% | 97% |   97% |7978|
 
 Table 2: Metrics obtained from the Logistic Regression supervised learning model on the test dataset
 
-	Precision	Recall	F1-Score	Support
-Invalid Comment Blocks (0)	92%	95%	94%	3770
-Valid Comment Blocks (1)	96%	93%	94%	4208
-Accuracy	-	-	94%	7978
-Macro Avg	94%	94%	94%	7978
-Weighted Avg	94%	94%	94%	7978
+|| Precision   |      Recall      |  F1-Score | Support |
+|-|----------|:-------------:|------:|--:|
+|Invalid Comment Blocks (0)| 92% |  95% | 94% |3770|
+|Valid Comment Blocks (1)| 96% | 93% |   94% |4208|
+|Accuracy| - | - |  94% |7978|
+|Macro Avg| 94% | 94% |   94% |7978|
+|Weighted Avg| 94% | 94% |   94% |7978|
 
 Table 3: Metrics obtained from the Naïve Bayes supervised learning model on the test dataset
 
-	Precision	Recall	F1-Score	Support
-Invalid Comment Blocks (0)	91%	92%	91%	3770
-Valid Comment Blocks (1)	92%	92%	92%	4208
-Accuracy	-	-	92%	7978
-Macro Avg	92%	92%	92%	7978
-Weighted Avg	92%	92%	92%	7978
-
-
+|| Precision   |      Recall      |  F1-Score | Support |
+|-|----------|:-------------:|------:|--:|
+|Invalid Comment Blocks (0)| 91% |  92% | 91% |3770|
+|Valid Comment Blocks (1)| 92% | 92% |   92% |4208|
+|Accuracy| - | - |  92% |7978|
+|Macro Avg| 92% | 92% |   92% |7978|
+|Weighted Avg| 92% | 92% |   92% |7978|
 
 Table 4: Training and test accuracy of 3 supervised ML models
 
-	fastText	LR	NB
-Training Accuracy	96.8%	95.2%	92.7%
-Test Accuracy	97.1%	93.8%	91.7%
+|| fastText   |      Logistic Regression      |  Naive Bayes |
+|-|----------|:-------------:|------:|
+|Training Accuracy| 96.8% |  95.2% | 92.7% |
+|Test Accuracy| 97.1% | 93.8% |   91.7% |
 
 ![](https://github.com/thanusiv/Open-Source-License-Validator/blob/master/images_for_report/fast_text_confusion_matrix.png)
 
