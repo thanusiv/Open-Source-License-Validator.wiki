@@ -1,0 +1,1 @@
+The objective is to determine whether machine learning can be used to detect if a given comment block found in a source repository contains an open-source license or not. This is a natural language processing task since comment blocks are a type of text and both supervised and unsupervised learning will be used to attempt this task.  
