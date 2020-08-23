@@ -1,10 +1,10 @@
 # [Introduction](introduction)
 ### [Supervised Learning](supervised-learning)
-### Unsupervised Learning
-### Data Preprocessing in Natural Language Processing
-### Objective
+### Unsupervised Learning(unsupervised-learning)
+### Data Preprocessing in Natural Language Processing(data-preprocessing-in-natural-language-processing)
+### Objective(objective)
 
-# Problem Definition
+# Problem Definition (problem-definition)
 ### Open-Source at BlackBerry QNX
 ### Machine Learning Pipeline
 ### Invalids Found in MongoDB Database 
