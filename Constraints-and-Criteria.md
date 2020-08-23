@@ -1,0 +1,9 @@
+The new solution must make significant improvements over the current regex method to prove to be viable. Firstly, there needs to be significant reduction in the number of false positives and false negatives when predicting comment blocks. To explain false positives and false negatives, a 1 will indicate that a comment block contains a license while a 0 indicates it does not. A false positive is when something is predicted to be a 1 (a valid license) but, it is not (supposed to be 0). A false negative is when a method predicts that a comment block is 0 but it is really a 1.  False negatives need to be reduced because missing a license can have consequences and reducing false positives gets rid of invalids that otherwise would be cluttering the database. Good metrics that can be used measure a false positive and false negative rate are precision and recall. Precision is the number of correct labels among labels predicted and recall is the number of labels that successfully were predicted among all real labels. Possessing a high precision means a low false positive rate while possessing high recall means a low false negative rate. Figure 5 showcases the differences of precision and recall in a visual format.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Precisionrecall.svg/350px-Precisionrecall.svg.png)
+
+Figure 5: A visual representation of precision and recall metrics (Wikipedia, n.d.)
+
+The solution must also be able to predict comment blocks very quickly since there could be thousands of licenses in a QNX project and even more when it comes to the individual comment blocks. A slow solution would mean less time for the manual verifications since determining compliance information for a product is done close to the release date. 
+
+Therefore, the proposed solution must be able to predict comment blocks to determine whether it is a license with a high precision, high recall and a fast prediction time. 
