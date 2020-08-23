@@ -1,20 +1,20 @@
 # [Introduction](introduction)
-## [Supervised Learning](supervised-learning)
-## Unsupervised Learning
-## Data Preprocessing in Natural Language Processing
-## Objective
+### [Supervised Learning](supervised-learning)
+### Unsupervised Learning
+### Data Preprocessing in Natural Language Processing
+### Objective
 
 # Problem Definition
-## Open-Source at BlackBerry QNX
-## Machine Learning Pipeline
-## Invalids Found in MongoDB Database 
-## Constraints and Criteria
+### Open-Source at BlackBerry QNX
+### Machine Learning Pipeline
+### Invalids Found in MongoDB Database 
+### Constraints and Criteria
 
 # Technical Progress
-## Machine Learning as a Solution
-## Unsupervised Learning as a Solution
-## Supervised Learning as a Solution
-## Remaining Challenges
+### Machine Learning as a Solution
+### Unsupervised Learning as a Solution
+### Supervised Learning as a Solution
+### Remaining Challenges
 
 # 4.0 Conclusions
 ## 4.1 Conclusions
