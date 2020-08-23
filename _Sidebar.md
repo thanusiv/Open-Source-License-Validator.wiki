@@ -1,5 +1,5 @@
-# [Introduction](Introduction)
-## Supervised Learning
+# [Introduction](introduction)
+## [Supervised Learning](supervised-learning)
 ## Unsupervised Learning
 ## Data Preprocessing in Natural Language Processing
 ## Objective
