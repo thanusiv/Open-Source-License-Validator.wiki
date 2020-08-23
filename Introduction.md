@@ -5,5 +5,5 @@ Machine learning (ML) is an attempt to get machines to improve on a specific obj
 Natural language processing (NLP) deals with the interaction between machines and natural language. It aims to create programs that can analyze and process large amounts of natural language data (Wikipedia, n.d.). In the past, NLP was largely rule-based where explicit rules were defined for things such as determining grammar. The recent boom that occurred for the NLP field is largely due to the ability for machine learning algorithms to help perform natural language processing tasks. This is done through the accumulation of a large “corpus” which is just a set of documents such as tweets from Twitter or paragraphs from a story. These datasets help these ML models understand the sophisticated language underneath and can perform tasks significantly better than rule-based algorithms. NLP has been used in language translation, speech recognition and natural language generation.
 
 There are 2 broad categories within machine learning that will be investigated in this report. These include:
-•	Supervised Learning
-•	Unsupervised Learning
+* Supervised Learning
+* Unsupervised Learning
