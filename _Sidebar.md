@@ -1,5 +1,3 @@
-***
-
 ## [Introduction](introduction)
 ### [Supervised Learning](supervised-learning)
 ### [Unsupervised Learning](unsupervised-learning)
@@ -27,5 +25,3 @@
 ## Conclusions
 ### [Conclusions](conclusions)
 ### [Next Steps and Recommendations](Next-Steps-and-Recommendations)
-
-***
