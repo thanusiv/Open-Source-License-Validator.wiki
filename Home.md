@@ -1,4 +1,5 @@
 Supervised learning is a broad category within machine learning that deals with mapping inputs to outputs to create input-output pairings. The inputs called features and outputs called labels used to develop a machine learning algorithm is called a training dataset. A supervised learning algorithm would analyze both the features and labels of the dataset and would learn to produce an appropriate mapping function that would map the given inputs to the corresponding output. Ideally, the supervised learning model can then infer the output of given input data that it has not seen before. This requires the model to generalize on the data that it is seeing during training to correctly determine unseen data. An example of a supervised learning model’s output can be seen in Figure 1. 
+
 ![](https://static.javatpoint.com/tutorial/machine-learning/images/classification-algorithm-in-machine-learning.png)
 Figure 1: A visualization of a supervised learning algorithm’s output (Javatpoint, n.d.) 
 
