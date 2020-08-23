@@ -11,7 +11,8 @@ A common supervised learning model is linear regression. Linear regression attem
 
 Another common supervised learning model is called logistic regression. It uses regression to predict a continues probability, ranging from 0 to 1 of a data sample belonging to a specific category or class. Based on that probability, the sample is then classified which makes this model ultimately a classification algorithm. Internally, the model attempts to find coefficients for the features found in the training set which are then multiplied by values of the inputs and then passed into a sigmoid function to obtain the probability. It is known for its use in binary classification but can be used in multi-variable classification using the multinomial logistic regression model. 
 
-![Figure 2](https://qph.fs.quoracdn.net/main-qimg-6ab7369356c16f17ac39fbb83d5d56c1)
+![](https://qph.fs.quoracdn.net/main-qimg-6ab7369356c16f17ac39fbb83d5d56c1)
+
 Figure 2: The sigmoid function that is used within the logistic regression algorithm (Quora, n.d.)
 
 The Naive Bayes classifier is a supervised machine learning algorithm that leverages Bayes’ Theorem to make predictions and classifications. Bayes’ Theorem is the basis of a branch of statistics called Bayesian Statistics where prior knowledge is considered before predicting new probabilities. The equation that defines Bayes’ Theorem is shown in Eqn. (1).
